@@ -1,0 +1,125 @@
+---
+title: Advanced Biohacking with Braint
+description: Learn how to combine substances, interpret research, and apply advanced strategies for peak cognitive performance.
+---
+
+## Stacking Nootropics and Supplement Synergies
+
+Combine substances strategically to amplify effects while minimizing side effects. Braint's guides highlight evidence-based stacks like caffeine with L-theanine for focus without jitters.
+
+<Columns cols={3}>
+  <Card title="Focus Stack" icon="zap" href="#focus-stack">
+    Caffeine (100mg) + L-Theanine (200mg).
+  </Card>
+  <Card title="Memory Stack" icon="brain" href="#memory-stack">
+    Lion's Mane (1g) + Bacopa Monnieri (300mg).
+  </Card>
+  <Card title="Energy Stack" icon="battery" href="#energy-stack">
+    Rhodiola Rosea (300mg) + Tyrosine (500mg).
+  </Card>
+</Columns>
+
+<Tabs>
+  <Tab title="Focus Stack" icon="target">
+    Start with 100mg caffeine and 200mg L-theanine. Take in the morning for sustained attention.
+
+    ```yaml
+    focus-stack:
+      caffeine: 100mg
+      l-theanine: 200mg
+      timing: morning
+      cycle: 5 days on, 2 off
+    ```
+  </Tab>
+  <Tab title="Memory Stack" icon="database">
+    Lion's Mane supports neurogenesis; pair with Bacopa for retention.
+
+    ```yaml
+    memory-stack:
+      lions-mane: 1000mg
+      bacopa: 300mg
+      timing: with meals
+      duration: 8-12 weeks
+    ```
+  </Tab>
+</Tabs>
+
+## Interpreting Scientific Studies and Evidence Levels
+
+Evaluate research critically. Look for randomized controlled trials (RCTs) over anecdotal reports.
+
+| Evidence Level | Description | Examples from Braint |
+| -------------- | ----------- | -------------------- |
+| Level 1 | Meta-analyses, systematic reviews | Caffeine + L-Theanine synergy |
+| Level 2 | RCTs with >50 participants | Lion's Mane on cognition |
+| Level 3 | Observational studies | Bacopa long-term effects |
+| Level 4 | Animal/preliminary human | Novel nootropics |
+
+<Callout kind="tip">
+  Prioritize studies with `n>50` and double-blind designs. Use Braint's evidence ratings to filter.
+</Callout>
+
+```mermaid
+graph TD
+    A[Find Study] --> B{RCT?}
+    B -->|Yes| C[Level 1-2: Strong]
+    B -->|No| D{Sample Size?}
+    D -->|Large| E[Level 3: Moderate]
+    D -->|Small| F[Level 4: Weak]
+    C --> G[Apply with Confidence]
+    E --> G
+    F --> H[Use Cautiously]
+```
+
+## Safety Considerations for Long-Term Use
+
+Monitor for tolerance and interactions. Cycle stacks to prevent downregulation.
+
+<Steps>
+  <Step title="Track Symptoms" icon="clipboard-list">
+    Log mood, sleep, and focus daily. Adjust if fatigue appears.
+  </Step>
+  <Step title="Bloodwork" icon="test-tube">
+    Test liver enzymes and hormones every 3 months.
+  </Step>
+  <Step title="Cycle Properly" icon="refresh-cw">
+    Use 4-6 weeks on, 1-2 weeks off.
+  </Step>
+</Steps>
+
+<Callout kind="danger">
+  Avoid MAOIs with tyramine-rich foods. Consult a doctor for polypharmacy.
+</Callout>
+
+## Customizing Routines Based on Individual Goals
+
+Tailor stacks to your needs using Braint's personalization quiz.
+
+<ExpandableGroup>
+  <Expandable title="For High-Stress Professionals" default-open="true">
+    Emphasize adaptogens like Ashwagandha (300mg) + Phosphatidylserine (100mg).
+
+    <CodeGroup tabs="Daily Routine,Weekly Log">
+      ```json
+      {
+        "goal": "stress-reduction",
+        "stack": ["ashwagandha:300mg", "ps:100mg"],
+        "metrics": ["cortisol", "sleep-quality"]
+      }
+      ```
+
+      ```csv
+      Date,Stress Level,Focus Score,Sleep Hours
+      2024-01-01,7/10,8/10,7.5
+      2024-01-02,5/10,9/10,8.0
+      ```
+    </CodeGroup>
+  </Expandable>
+  <Expandable title="For Creatives Seeking Flow">
+    Experiment with microdoses of Phenylpiracetam (100mg, 2x/week).
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="info">
+  Track progress with apps like Braint's journal. Reassess every 4 weeks.
+</Callout>

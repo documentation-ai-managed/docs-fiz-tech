@@ -1,0 +1,104 @@
+---
+title: Introduction to Braint
+description: Braint is your comprehensive resource for biohacking, nootropics, and supplements, offering scientifically-backed guides to enhance cognitive function safely and effectively.
+---
+
+## Overview
+
+Braint empowers you to optimize your cognitive performance through evidence-based information on biohacking, nootropics, and supplements. With guides covering over 100 substances, you get detailed insights into effects, optimal dosages, interactions, and safety profiles. Whether you are a beginner exploring focus enhancers or an advanced biohacker stacking compounds, Braint provides the science you need to make informed decisions.
+
+<Callout kind="info">
+Braint's mission is to democratize biohacking knowledge, ensuring you enhance cognition without unnecessary risks.
+</Callout>
+
+## Key Features
+
+Explore Braint's core capabilities designed for practical use:
+
+<Columns cols={3}>
+  <Card title="Substance Guides" icon="book-open" href="#substance-guides">
+    In-depth profiles on caffeine, L-theanine, lion's mane, and more, backed by clinical studies.
+  </Card>
+  <Card title="Dosage Recommendations" icon="zap" href="#dosage-calculator">
+    Personalized calculators factoring in body weight, tolerance, and goals.
+  </Card>
+  <Card title="Safety Profiles" icon="shield" href="#safety-profiles">
+    Risk assessments, side effects, and contraindications for safe stacking.
+  </Card>
+</Columns>
+
+These features help you build effective stacks tailored to your needs, from sustained focus to memory enhancement.
+
+## Benefits for You
+
+Braint delivers targeted advantages based on your goals. Switch between perspectives to see how it applies:
+
+<Tabs>
+  <Tab title="Biohackers" icon="zap">
+    Stack nootropics confidently with interaction checkers and long-term tracking tools. Avoid trial-and-error by following validated protocols.
+  </Tab>
+  <Tab title="Students & Professionals" icon="users">
+    Boost focus and retention during exams or deadlines. Guides on modafinil alternatives and natural energizers keep you sharp without crashes.
+  </Tab>
+  <Tab title="Wellness Enthusiasts" icon="heart">
+    Improve sleep quality and mood with adaptogens like rhodiola. Science-backed advice ensures sustainable cognitive gains.
+  </Tab>
+</Tabs>
+
+## Quick Start
+
+Get up and running in minutes:
+
+<Steps>
+  <Step title="Search Substances" icon="search">
+    Use the search bar to find guides on popular nootropics like bacopa monnieri.
+  </Step>
+  <Step title="Review Dosages" icon="calculator">
+    Input your details into the dosage tool for precise recommendations.
+  </Step>
+  <Step title="Check Interactions" icon="alert-triangle">
+    Validate your stack for safety before starting.
+  </Step>
+  <Step title="Track Progress" icon="trending-up">
+    Log effects in your personal dashboard to refine your regimen.
+  </Step>
+</Steps>
+
+## Example: Simple Dosage Calculator
+
+Integrate Braint's logic into your apps with this JavaScript example:
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  function calculateCaffeineDose(weightKg, goal = 'focus') {
+    const baseDose = 3; // mg per kg
+    const adjustment = goal === 'energy' ? 1.2 : 1.0;
+    return Math.round(weightKg * baseDose * adjustment);
+  }
+
+  // Usage
+  console.log(calculateCaffeineDose(70)); // 210 mg for focus
+  ```
+  ```python
+  def calculate_caffeine_dose(weight_kg, goal='focus'):
+      base_dose = 3  # mg per kg
+      adjustment = 1.2 if goal == 'energy' else 1.0
+      return round(weight_kg * base_dose * adjustment)
+
+  # Usage
+  print(calculate_caffeine_dose(70))  # 210 mg for focus
+  ```
+</CodeGroup>
+
+## Next Steps
+
+<Expandable title="Frequently Asked Questions" default-open="true">
+  <Expandable title="Is Braint free?">
+    Yes, core guides are free. Premium features unlock advanced calculators.
+  </Expandable>
+  <Expandable title="How current is the research?">
+    Guides update quarterly with the latest peer-reviewed studies.
+  </Expandable>
+</Expandable>
+
+Ready to dive deeper? Bookmark your favorite substances and start biohacking today.
